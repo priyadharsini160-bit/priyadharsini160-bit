@@ -1,20 +1,55 @@
-# priyadharsini-160
-My GitHub Profile 
-Hi there, I'm Priya Dharsini R👋
-🧬 Bioinformatics Engineering Student
-Exploring the world of biology through code.
-- 🎓 Pursuing Bioinformatics Engineering at Saveetha School of Engineering.
-- 🌱 Currently learning Python, Perl and computational biology.
-- 🔬 Interested in genomics, drug discovery and biological data analysis.
-- 🤖 Exploring artificial intelligence in healthcare.
-- 💻 Practising problem-solving through LeetCode.
-- 📸 Photography enthusiast.
-🛠️ Technical Skills & Learning
-Python C Perl MySQL HTML CSS Git
-🔬 Bioinformatics Tools
-NCBI UniProt BLAST STRING PDB
-🚀 Projects
-- 🌾 OryzaVerse
-- 🌿 PhytoSignal
-- 🧬 Plant Metabolite Analysis
-- 🤖 AI-Powered Career Path Recommender
+<h1 align="center">Hi 👋, I'm Priya Dharsini R</h1>
+<h3 align="center">🧬 Bioinformatics Engineering Student</h3>
+
+<p align="center">
+  Exploring Biology Through Code
+</p>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Studying Bioinformatics at Saveetha School of Engineering
+- 🌱 Currently learning Python, Perl and Computational Biology
+- 🧬 Interested in Genomics and Drug Discovery
+- 🤖 Exploring AI in Healthcare
+- 💻 Practising problem-solving on LeetCode
+- 📸 Passionate about Photography
+
+---
+
+## 🛠️ Languages & Tools
+
+![Skills](https://skillicons.dev/icons?i=python,c,perl,mysql,html,css,git,github,vscode)
+
+---
+
+## 🔬 Bioinformatics Tools
+
+`NCBI` `UniProt` `BLAST` `STRING` `PDB`
+
+---
+
+## 🚀 My Projects
+
+| Project | Domain |
+|---------|--------|
+| 🌾 OryzaVerse | Agricultural Bioinformatics |
+| 🌿 PhytoSignal | Computational Immunology |
+| 🧬 Plant Metabolite Analysis | Phytochemistry |
+| 🤖 AI Career Path Recommender | Machine Learning |
+
+---
+
+## 🎯 Current Goals
+
+- Strengthening my programming skills
+- Building real-world bioinformatics projects
+- Exploring AI and Machine Learning
+- Contributing to open-source projects
+
+---
+
+<p align="center">
+  <i>Where Biology Meets Technology 🧬</i>
+</p> 
