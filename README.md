@@ -40,7 +40,23 @@
 | 🤖 AI Career Path Recommender | Machine Learning |
 
 ---
+## 📊 GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=priyadharsini160-bit&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=priyadharsini160-bit&theme=tokyonight&hide_border=true" />
+</p>
+
+## 💻 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyadharsini160-bit&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 ## 🎯 Current Goals
 
 - Strengthening my programming skills
