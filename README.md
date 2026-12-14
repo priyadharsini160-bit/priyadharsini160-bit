@@ -56,7 +56,8 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyadharsini160-bit&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+</p> 
+
 ## 🎯 Current Goals
 
 - Strengthening my programming skills
