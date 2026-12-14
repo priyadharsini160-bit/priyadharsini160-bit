@@ -36,7 +36,7 @@
 |---------|--------|---------|
 | 🌾 OryzaVerse | Agricultural Bioinformatics | [Live Demo](https://priyadharsini160-bit.github.io/OryzaVerse/) • [Code](https://github.com/priyadharsini160-bit/OryzaVerse) |
 | 🌿 PhytoSignal | Computational Immunology | [Live Demo](https://priyadharsini160-bit.github.io/Phytosignal/) • [Code](https://github.com/priyadharsini160-bit/Phytosignal) | 
-| 🧬 Plant Metabolite Analysis | Phytochemistry | Coming Soon |
+| 🌿 Plant Metabolite Analysis | Phytochemistry | [Live Demo](https://priyadharsini160-bit.github.io/Plant-Metabolite-Analysis/) • [Code](https://github.com/priyadharsini160-bit/Plant-Metabolite-Analysis) |
 | 🤖 AI Career Path Recommender | Artificial Intelligence | Coming Soon |
 | 💻 LeetCode Solutions | Data Structures & Algorithms | [View Solutions](https://github.com/priyadharsini160-bit/LeetCode-Solutions) |
 
