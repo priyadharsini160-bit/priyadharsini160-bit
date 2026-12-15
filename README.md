@@ -35,9 +35,9 @@
 | Project | Domain | Explore |
 |---------|--------|---------|
 | 🌾 OryzaVerse | Agricultural Bioinformatics | [Live Demo](https://priyadharsini160-bit.github.io/OryzaVerse/) • [Code](https://github.com/priyadharsini160-bit/OryzaVerse) |
-| 🌿 PhytoSignal | Computational Immunology | [Live Demo](https://priyadharsini160-bit.github.io/Phytosignal/) • [Code](https://github.com/priyadharsini160-bit/Phytosignal) | 
-| 🌿 Plant Metabolite Analysis | Phytochemistry | [Live Demo](https://priyadharsini160-bit.github.io/Plant-Metabolite-Analysis/) • [Code](https://github.com/priyadharsini160-bit/Plant-Metabolite-Analysis) |
-| 🤖 AI Career Path Recommender | Artificial Intelligence | Coming Soon |
+| 🌿 PhytoSignal | Computational Immunology | [Live Demo](https://priyadharsini160-bit.github.io/Phytosignal/) • [Code](https://github.com/priyadharsini160-bit/Phytosignal) |
+| 🧬 Plant Metabolite Analysis | Phytochemistry | [Live Demo](https://priyadharsini160-bit.github.io/Plant-Metabolite-Analysis/) • [Code](https://github.com/priyadharsini160-bit/Plant-Metabolite-Analysis) |
+| 🤖 Pathfinder | Recommendation Systems | [Live Demo](https://priyadharsini160-bit.github.io/AI-Career-Path-Recommender/) • [Code](https://github.com/priyadharsini160-bit/AI-Career-Path-Recommender) |
 | 💻 LeetCode Solutions | Data Structures & Algorithms | [View Solutions](https://github.com/priyadharsini160-bit/LeetCode-Solutions) |
 
 ---
